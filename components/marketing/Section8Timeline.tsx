@@ -7,6 +7,8 @@ interface Props {
     primaryColor: string;
     secondaryColor: string;
     projectCity: string;
+    timelineStep2Date?: string;
+    timelineStep3Date?: string;
   };
 }
 
@@ -88,7 +90,7 @@ export const Section8Timeline: React.FC<Props> = ({ config }) => {
           <div className="bg-white rounded-xl sm:rounded-[2rem] p-3 sm:p-6 md:p-8 lg:p-12 flex flex-col items-center text-center shadow-lg min-h-[200px] sm:min-h-[280px] md:min-h-[400px] justify-start">
             <span className="text-[7px] sm:text-[9px] md:text-xs font-black italic uppercase tracking-widest text-slate-800 mb-2 sm:mb-4 md:mb-10 flex-shrink-0">STEP 2</span>
             <h3 className="text-[10px] sm:text-sm md:text-2xl lg:text-3xl font-black text-slate-900 uppercase italic leading-tight tracking-tighter mb-2 sm:mb-4 md:mb-8 flex-shrink-0">
-              NOTICE TO PROCEED<br/>REQUESTED ON OR BEFORE APRIL 15TH<br/>2026
+              NOTICE TO PROCEED<br/>REQUESTED ON OR BEFORE<br/>{config.timelineStep2Date || 'APRIL 15TH 2026'}
             </h3>
             <div className="flex-1 flex items-center justify-center min-h-0">
               <p className="text-[6px] sm:text-[8px] md:text-[10px] lg:text-xs font-bold text-slate-500 italic leading-snug uppercase tracking-tight max-w-[140px] sm:max-w-[180px] md:max-w-[220px]">
@@ -101,7 +103,7 @@ export const Section8Timeline: React.FC<Props> = ({ config }) => {
           <div className="bg-white rounded-xl sm:rounded-[2rem] p-3 sm:p-6 md:p-8 lg:p-12 flex flex-col items-center text-center shadow-lg min-h-[200px] sm:min-h-[280px] md:min-h-[400px] justify-start relative">
             <span className="text-[7px] sm:text-[9px] md:text-xs font-black italic uppercase tracking-widest text-slate-800 mb-2 sm:mb-4 md:mb-10 flex-shrink-0">STEP 3</span>
             <h3 className="text-[10px] sm:text-sm md:text-2xl lg:text-3xl font-black text-slate-900 uppercase italic leading-tight tracking-tighter mb-2 sm:mb-4 md:mb-8 flex-shrink-0">
-              CORE SPONSORSHIPS<br/>CONFIRMED<br/>JUNE 15
+              CORE SPONSORSHIPS<br/>CONFIRMED<br/>{config.timelineStep3Date || 'JUNE 15'}
             </h3>
             <div className="flex-1 flex items-center justify-center min-h-0">
               <p className="text-[6px] sm:text-[8px] md:text-[10px] lg:text-xs font-bold text-slate-500 italic leading-snug uppercase tracking-tight max-w-[140px] sm:max-w-[180px] md:max-w-[220px]">
