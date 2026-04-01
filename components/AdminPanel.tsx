@@ -355,6 +355,18 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ city, sponsorId, isOpen,
                   onChange={(val) => handleUpdateField('sponsorRender', val)}
                   isOverridden={localSponsor.overrides.sponsorRender !== undefined}
                 />
+                <SidebarInput
+                  label="Title Sponsor PDF/Image"
+                  value={localSponsor.overrides.titleSponsorImage ?? localTemplate.titleSponsorImage ?? ''}
+                  onChange={(val) => handleUpdateField('titleSponsorImage', val)}
+                  isOverridden={localSponsor.overrides.titleSponsorImage !== undefined}
+                />
+                <SidebarInput
+                  label="Presenting Sponsor PDF/Image"
+                  value={localSponsor.overrides.presentingSponsorImage ?? localTemplate.presentingSponsorImage ?? ''}
+                  onChange={(val) => handleUpdateField('presentingSponsorImage', val)}
+                  isOverridden={localSponsor.overrides.presentingSponsorImage !== undefined}
+                />
                 <section className="space-y-8">
                   <div className="flex justify-between items-center border-b border-white/5 pb-4">
                     <h3 className="text-[10px] font-black text-[#009cdc] uppercase tracking-[0.4em]">Program Alignment</h3>
@@ -728,6 +740,16 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ city, sponsorId, isOpen,
                     label="Master Plan Map Layer"
                     value={localTemplate.masterPlanBackground}
                     onChange={(val) => handleUpdateField('masterPlanBackground', val)}
+                  />
+                  <SidebarInput
+                    label="Title Sponsor PDF/Image"
+                    value={localTemplate.titleSponsorImage ?? ''}
+                    onChange={(val) => handleUpdateField('titleSponsorImage', val)}
+                  />
+                  <SidebarInput
+                    label="Presenting Sponsor PDF/Image"
+                    value={localTemplate.presentingSponsorImage ?? ''}
+                    onChange={(val) => handleUpdateField('presentingSponsorImage', val)}
                   />
                 </section>
 
