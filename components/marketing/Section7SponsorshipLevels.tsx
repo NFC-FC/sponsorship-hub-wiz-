@@ -7,6 +7,8 @@ interface Props {
     primaryColor: string;
     secondaryColor: string;
     sponsorName: string;
+    titleSponsorImage?: string;
+    presentingSponsorImage?: string;
   };
 }
 
@@ -19,7 +21,7 @@ const Section7SponsorshipLevels: React.FC<Props> = ({ config }) => {
       title: 'Title Sponsor',
       subtitle: 'Program Tier',
       description: 'The highest tier of community alignment, providing permanent name-in-title visibility across the entire city-wide network.',
-      detailsImage: 'https://raw.githubusercontent.com/NFC-FC/NFC-image-hosting/main/TITLE%20SPONSOR.png',
+      detailsImage: config.titleSponsorImage || 'https://raw.githubusercontent.com/NFC-FC/NFC-image-hosting/main/TITLE%20SPONSOR.png',
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-white w-8 h-8 sm:w-16 sm:h-16">
           <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
@@ -32,7 +34,7 @@ const Section7SponsorshipLevels: React.FC<Props> = ({ config }) => {
       title: 'Presenting Sponsor',
       subtitle: 'Program Tier',
       description: 'Proudly Presenting the Local Campaign to the Community with strategic alignment and activation opportunities.',
-      detailsImage: 'https://github.com/olivialem/NFC-FC/blob/main/Presenting%20Sponsor%20Funding%20Card.png?raw=true',
+      detailsImage: config.presentingSponsorImage || 'https://github.com/olivialem/NFC-FC/blob/main/Presenting%20Sponsor%20Funding%20Card.png?raw=true',
       icon: (
         <img 
           src="https://raw.githubusercontent.com/NFC-FC/NFC-image-hosting/79f217a46638bf99776ee5f17fb2151b8cb5cf39/Medal.png" 

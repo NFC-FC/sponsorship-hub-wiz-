@@ -87,6 +87,8 @@ export interface SiteConfig {
   existingSiteName?: string;
   existingSiteAddress?: string;
   programAlignmentCards?: string[];
+  titleSponsorImage?: string;
+  presentingSponsorImage?: string;
 }
 
 /**
@@ -122,6 +124,8 @@ export interface CityTemplate {
   existingSiteName?: string;
   existingSiteAddress?: string;
   programAlignmentCards?: string[];
+  titleSponsorImage?: string;
+  presentingSponsorImage?: string;
 }
 
 /**
@@ -243,6 +247,8 @@ const initialCities: CityGroup[] = [
       communityAccess: '650k+',
       annualUses: '250k+',
       caloriesBurned: '25M+',
+      titleSponsorImage: 'https://raw.githubusercontent.com/NFC-FC/NFC-image-hosting/main/TITLE%20SPONSOR.png',
+      presentingSponsorImage: 'https://github.com/olivialem/NFC-FC/blob/main/Presenting%20Sponsor%20Funding%20Card.png?raw=true',
     },
     sponsors: [
       {
