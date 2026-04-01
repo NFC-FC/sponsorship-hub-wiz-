@@ -89,6 +89,8 @@ export interface SiteConfig {
   programAlignmentCards?: string[];
   titleSponsorImage?: string;
   presentingSponsorImage?: string;
+  timelineStep2Date?: string;
+  timelineStep3Date?: string;
 }
 
 /**
@@ -126,6 +128,8 @@ export interface CityTemplate {
   programAlignmentCards?: string[];
   titleSponsorImage?: string;
   presentingSponsorImage?: string;
+  timelineStep2Date?: string;
+  timelineStep3Date?: string;
 }
 
 /**
@@ -249,6 +253,8 @@ const initialCities: CityGroup[] = [
       caloriesBurned: '25M+',
       titleSponsorImage: 'https://raw.githubusercontent.com/NFC-FC/NFC-image-hosting/main/TITLE%20SPONSOR.png',
       presentingSponsorImage: 'https://github.com/olivialem/NFC-FC/blob/main/Presenting%20Sponsor%20Funding%20Card.png?raw=true',
+      timelineStep2Date: 'APRIL 15TH 2026',
+      timelineStep3Date: 'JUNE 15',
     },
     sponsors: [
       {

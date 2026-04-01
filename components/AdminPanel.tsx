@@ -367,6 +367,18 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ city, sponsorId, isOpen,
                   onChange={(val) => handleUpdateField('presentingSponsorImage', val)}
                   isOverridden={localSponsor.overrides.presentingSponsorImage !== undefined}
                 />
+                <SidebarInput
+                  label="Timeline Step 2 Date"
+                  value={localSponsor.overrides.timelineStep2Date ?? localTemplate.timelineStep2Date ?? ''}
+                  onChange={(val) => handleUpdateField('timelineStep2Date', val)}
+                  isOverridden={localSponsor.overrides.timelineStep2Date !== undefined}
+                />
+                <SidebarInput
+                  label="Timeline Step 3 Date"
+                  value={localSponsor.overrides.timelineStep3Date ?? localTemplate.timelineStep3Date ?? ''}
+                  onChange={(val) => handleUpdateField('timelineStep3Date', val)}
+                  isOverridden={localSponsor.overrides.timelineStep3Date !== undefined}
+                />
                 <section className="space-y-8">
                   <div className="flex justify-between items-center border-b border-white/5 pb-4">
                     <h3 className="text-[10px] font-black text-[#009cdc] uppercase tracking-[0.4em]">Program Alignment</h3>
@@ -750,6 +762,16 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ city, sponsorId, isOpen,
                     label="Presenting Sponsor PDF/Image"
                     value={localTemplate.presentingSponsorImage ?? ''}
                     onChange={(val) => handleUpdateField('presentingSponsorImage', val)}
+                  />
+                  <SidebarInput
+                    label="Timeline Step 2 Date"
+                    value={localTemplate.timelineStep2Date ?? ''}
+                    onChange={(val) => handleUpdateField('timelineStep2Date', val)}
+                  />
+                  <SidebarInput
+                    label="Timeline Step 3 Date"
+                    value={localTemplate.timelineStep3Date ?? ''}
+                    onChange={(val) => handleUpdateField('timelineStep3Date', val)}
                   />
                 </section>
 
