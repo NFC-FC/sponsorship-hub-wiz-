@@ -12,6 +12,7 @@ interface Props {
     accentColor: string;
     sponsorName: string;
     cityLogo: string;
+    footerCardDark?: boolean;
   };
 }
 
@@ -32,7 +33,7 @@ export const Footer: React.FC<Props> = ({ config }) => {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="bg-white rounded-2xl sm:rounded-[3rem] md:rounded-[6rem] p-5 sm:p-8 md:p-20 shadow-[0_40px_100px_rgba(0,0,0,0.3)] max-w-7xl w-full flex flex-col items-center min-w-0"
+            className={`${config.footerCardDark ? 'bg-slate-200' : 'bg-white'} rounded-2xl sm:rounded-[3rem] md:rounded-[6rem] p-5 sm:p-8 md:p-20 shadow-[0_40px_100px_rgba(0,0,0,0.3)] max-w-7xl w-full flex flex-col items-center min-w-0`}
           >
             {/* 1. Impact Statement — first part primary/bold, second part secondary/less bold */}
             <div className="text-center mb-6 sm:mb-8 md:mb-12 px-2 sm:px-4 md:px-12 min-w-0 w-full">

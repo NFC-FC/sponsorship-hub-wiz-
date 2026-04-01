@@ -91,6 +91,7 @@ export interface SiteConfig {
   presentingSponsorImage?: string;
   timelineStep2Date?: string;
   timelineStep3Date?: string;
+  footerCardDark?: boolean;
 }
 
 /**
@@ -130,6 +131,7 @@ export interface CityTemplate {
   presentingSponsorImage?: string;
   timelineStep2Date?: string;
   timelineStep3Date?: string;
+  footerCardDark?: boolean;
 }
 
 /**

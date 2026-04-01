@@ -379,6 +379,18 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ city, sponsorId, isOpen,
                   onChange={(val) => handleUpdateField('timelineStep3Date', val)}
                   isOverridden={localSponsor.overrides.timelineStep3Date !== undefined}
                 />
+                <div className="flex items-center justify-between py-2">
+                  <div>
+                    <p className="text-[10px] font-black text-zinc-300 uppercase tracking-[0.2em]">Dark Footer Card</p>
+                    <p className="text-[8px] text-zinc-500 font-bold mt-1">Use grey background when sponsor logo has white text</p>
+                  </div>
+                  <button
+                    onClick={() => handleUpdateField('footerCardDark', !(localSponsor.overrides.footerCardDark ?? localTemplate.footerCardDark ?? false))}
+                    className={`w-10 h-5 rounded-full transition-colors relative ${(localSponsor.overrides.footerCardDark ?? localTemplate.footerCardDark) ? 'bg-[#009cdc]' : 'bg-zinc-700'}`}
+                  >
+                    <div className={`absolute top-0.5 w-4 h-4 rounded-full bg-white shadow transition-transform ${(localSponsor.overrides.footerCardDark ?? localTemplate.footerCardDark) ? 'translate-x-5' : 'translate-x-0.5'}`} />
+                  </button>
+                </div>
                 <section className="space-y-8">
                   <div className="flex justify-between items-center border-b border-white/5 pb-4">
                     <h3 className="text-[10px] font-black text-[#009cdc] uppercase tracking-[0.4em]">Program Alignment</h3>
